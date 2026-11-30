@@ -54,6 +54,6 @@
 ## このリポジトリについて（メモ）
 - GitHub: `sputnik0416-cmyk/hygge-tokyo-column`
 - 2026-11-30 時点で、このリポジトリの中身（`/columns/one-room-lighting/`、`sitemap.xml` など）は古く、公開中の hyggetokyo.com とは一致していない。公開中の `/column/` は静的HTMLで記事6ページ（詳細は 進行表.md）
-- 公開中ファイルの「元」がどこにあるかは確認中。確認できるまで、このリポジトリのファイルを公開中サイトの正しい状態とみなさない
+- 2026-11-30 の公開中ファイル一式を `公開中サイトの控え_2026-11-30/` に保存した（外から読み込んだ控え。サーバー上の未リンクのファイルは含まない）
 - サイトの確認は `curl https://hyggetokyo.com/...` で行える（環境「hygge-tokyo-column」で hyggetokyo.com と hyggetokyo.official.ec を許可済み）
 - 定期レポートは `レポート/`、Codex とのやり取りは `_やりとり/` に置く
